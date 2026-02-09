@@ -1,0 +1,6 @@
+SARVAM_API_KEY=your_sarvam_ai_api_key_here
+PORT=5000
+FLASK_ENV=development
+TWILIO_ACCOUNT_SID=your_twilio_account_sid
+TWILIO_AUTH_TOKEN=your_twilio_auth_token
+TWILIO_FROM_NUMBER=your_twilio_phone_number
